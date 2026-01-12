@@ -43,11 +43,11 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-#root,
-body>div:first-child {
+#root {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  justify-content: flex-start;
 }
 
 /* Typography */

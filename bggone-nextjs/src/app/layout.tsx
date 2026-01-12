@@ -105,7 +105,7 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body className={inter.variable}>
+      <body className={inter.variable} suppressHydrationWarning>
         {children}
       </body>
     </html>
